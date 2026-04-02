@@ -1,0 +1,50 @@
+name: peoplemap
+description: A personal CRM and relationship manager
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Database
+  sqflite: ^2.3.0
+  path_provider: ^2.1.1
+  path: ^1.8.3
+  
+  # UI Components
+  google_fonts: ^6.1.0
+  flutter_slidable: ^3.0.1
+  flutter_staggered_animations: ^1.1.1
+  cached_network_image: ^3.3.0
+  
+  # Charts & Graphs
+  fl_chart: ^0.66.0
+  graphview: ^1.2.0
+  
+  # Image & Media
+  image_picker: ^1.0.7
+  screenshot: ^2.1.0
+  share_plus: ^7.2.1
+  
+  # Utilities
+  url_launcher: ^6.2.5
+  intl: ^0.19.0
+  uuid: ^4.3.3
+  permission_handler: ^11.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
